@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ZAGIMAR — tienda online de calzado femenino. Encuentra el estilo que va contigo.">
+<title>ZAGIMAR | Calzado que expresa tu estilo</title>
+<style>
+:root{--ink:#20202a;--muted:#777681;--cream:#fbf7f2;--rose:#c98286;--rose-dark:#a95f68;--line:#eee5df;--white:#fff;--gold:#c6a16b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}button,input,select{font:inherit}button{cursor:pointer}.topbar{background:var(--ink);color:#fff;text-align:center;padding:9px 14px;font-size:12px;letter-spacing:.08em}.header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;min-height:76px;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{font-family:Georgia,serif;font-size:30px;letter-spacing:.16em;font-weight:bold;color:var(--ink);text-decoration:none}.logo span{color:var(--rose-dark)}.navlinks{display:flex;gap:26px}.navlinks a{color:var(--ink);text-decoration:none;font-size:13px}.navlinks a:hover{color:var(--rose-dark)}.cart-btn{border:1px solid var(--line);background:#fff;padding:10px 14px;border-radius:30px;color:var(--ink)}.hero{background:linear-gradient(110deg,rgba(32,32,42,.78),rgba(32,32,42,.16)),url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:490px;display:flex;align-items:center;color:#fff}.hero-inner{max-width:1180px;width:100%;margin:auto;padding:65px 24px}.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:11px}.hero h1{font:normal clamp(42px,6vw,72px)/1.03 Georgia,serif;max-width:570px;margin:18px 0}.hero p{max-width:420px;line-height:1.7;color:#f4eeee}.primary{display:inline-block;border:0;background:var(--rose);color:white;padding:14px 24px;text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:16px}.primary:hover{background:var(--rose-dark)}.section{max-width:1180px;margin:auto;padding:66px 22px}.section-head{text-align:center;margin-bottom:30px}.section-head small{color:var(--rose-dark);letter-spacing:.2em;text-transform:uppercase}.section-head h2{font:normal 38px Georgia,serif;margin:10px 0}.section-head p{color:var(--muted);font-size:14px}.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:25px 0 30px}.filter{border:1px solid var(--line);background:#fff;padding:9px 17px;border-radius:30px;font-size:12px;color:var(--muted)}.filter.active,.filter:hover{background:var(--ink);color:#fff;border-color:var(--ink)}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{border:1px solid var(--line);background:#fff;overflow:hidden}.product-img{height:250px;background:#f4eeea;position:relative;overflow:hidden}.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.product:hover .product-img img{transform:scale(1.04)}.tag{position:absolute;top:12px;left:12px;background:#fff;padding:6px 9px;font-size:10px;letter-spacing:.08em}.product-info{padding:16px}.product-info h3{font:normal 18px Georgia,serif;margin:0 0 7px}.desc{font-size:12px;color:var(--muted);margin:0 0 12px}.price{font-weight:bold;font-size:15px}.old{color:#aaa;text-decoration:line-through;font-weight:normal;font-size:12px;margin-left:7px}.stock{font-size:11px;color:#63806b;margin:10px 0}.add{width:100%;background:var(--ink);color:#fff;border:0;padding:12px;margin-top:8px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.add:hover{background:var(--rose-dark)}.features{background:var(--cream)}.feature-grid{max-width:1180px;margin:auto;padding:35px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:25px;text-align:center}.feature strong{font:normal 19px Georgia,serif}.feature p{font-size:12px;color:var(--muted);line-height:1.6}.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-img{min-height:350px;background:url('https://d13xymm0hzzbsd.cloudfront.net/1/20260703/17831201022163.webp') center/cover}.about h2{font:normal 40px Georgia,serif}.about p{color:var(--muted);line-height:1.8;font-size:14px}.newsletter{background:var(--ink);color:#fff;text-align:center;padding:55px 20px}.newsletter h2{font:normal 34px Georgia,serif;margin:0 0 10px}.newsletter p{color:#d5d1d1;font-size:13px}.footer{background:#17171e;color:#ddd;padding:35px 22px;text-align:center}.footer .logo{color:#fff;font-size:24px}.footer p{font-size:11px;color:#aaa;line-height:1.8}.modal-bg{display:none;position:fixed;inset:0;background:#0008;z-index:50;align-items:center;justify-content:center;padding:15px}.modal-bg.show{display:flex}.modal{background:#fff;padding:25px;width:min(460px,100%);max-height:90vh;overflow:auto;position:relative;border-radius:10px}.close{position:absolute;right:14px;top:10px;border:0;background:none;font-size:25px}.modal h3{font:normal 25px Georgia,serif;margin-top:5px}.sizes{display:flex;gap:8px;margin:12px 0 20px;flex-wrap:wrap}.size{border:1px solid var(--line);background:#fff;padding:10px 14px;border-radius:6px}.size.selected{background:var(--ink);color:#fff;border-color:var(--ink)}.modal label{font-size:12px;color:var(--muted)}.modal .add{margin-top:14px}.cart-line{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:12px 0;font-size:13px}.cart-line small{display:block;color:var(--muted);margin-top:5px}.cart-total{display:flex;justify-content:space-between;font-weight:bold;padding:18px 0}.empty{color:var(--muted);font-size:13px}.notice{font-size:11px;color:var(--muted);line-height:1.5;margin-top:12px}
+.theme-btn{border:1px solid var(--line);background:#fff;color:var(--ink);width:42px;height:42px;border-radius:50%;font-size:17px}
+.theme-btn:hover{background:var(--rose);color:#fff}
+.cart-actions{display:grid;gap:8px;margin-top:8px}.cart-actions .add{margin-top:0}.continue-btn{background:transparent;border:1px solid var(--line);color:var(--ink);width:100%;padding:12px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;border-radius:6px}.continue-btn:hover{background:var(--cream)}
+body.dark{--ink:#f5edf0;--muted:#bdb5b8;--cream:#25242a;--line:#45434b;--white:#1d1c22;background:#18171c;color:#f5edf0}
+body.dark .header,body.dark .modal,body.dark .product,body.dark .filter,body.dark .cart-btn,body.dark .theme-btn,body.dark .size,body.dark .continue-btn,body.dark .option-card{background:#24232a;color:#f5edf0}
+body.dark .topbar,body.dark .footer,body.dark .newsletter{background:#111116}body.dark .logo{color:#f5edf0}body.dark .navlinks a{color:#f5edf0}body.dark .filter.active,body.dark .filter:hover,body.dark .add,body.dark .size.selected{background:#c98286;color:#fff;border-color:#c98286}body.dark .product-img,body.dark .modal-bg{background:#29282f}body.dark .tag{background:#24232a;color:#fff}body.dark .old{color:#999}body.dark .continue-btn:hover{background:#34333b}
+
+/* Checkout, tarjetas seleccionables y confirmación */
+.checkout-form{display:grid;gap:12px;margin-top:14px}
+.checkout-form label{display:grid;gap:6px;font-size:12px;color:var(--muted)}
+.checkout-form input,.checkout-form select,.checkout-form textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--cream);color:var(--ink);font:inherit}
+.checkout-help{font-size:11px;color:var(--muted);line-height:1.5}
+.step-title{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 16px}.step-title span{font-size:11px;border:1px solid var(--line);padding:7px 10px;border-radius:20px}.step-title .active{background:var(--ink);color:white;border-color:var(--ink)}
+
+.option-group{display:grid;gap:8px;margin:4px 0 6px}
+.option-card{border:1px solid var(--line);border-radius:9px;padding:12px;transition:.2s;background:var(--white);text-align:left}
+.option-card.selected{border-color:var(--rose-dark);background:#fdf6f6}
+body.dark .option-card.selected{background:#2f2629;border-color:#c98286}
+.option-header{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:bold}
+.option-badge{font-size:11px;color:var(--rose-dark);font-weight:bold}
+body.dark .option-badge{color:#e6a4a8}
+.option-desc{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.45}
+.option-detail{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:12px;line-height:1.65}
+.option-card.selected .option-detail{display:block}
+.copy-btn{background:var(--ink);color:#fff;border:0;border-radius:5px;padding:4px 9px;font-size:11px;margin-left:6px}
+body.dark .copy-btn{background:#c98286;color:#fff}
+.card-demo-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:8px;margin-top:8px}
+
+.summary-box{background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13px;display:grid;gap:7px;margin-top:4px}
+.summary-row{display:flex;justify-content:space-between}
+.summary-total{font-weight:bold;font-size:15px;border-top:1px solid var(--line);padding-top:8px;margin-top:2px}
+.inline-feedback{display:none;padding:10px 12px;border-radius:8px;font-size:12px;line-height:1.5;background:#fdf0f1;color:#8d3b45;border:1px solid #f0cfd3}
+.inline-feedback.show{display:block}
+
+.order-confirmation{display:none;position:fixed;inset:0;z-index:70;background:#0009;overflow:auto;padding:18px;align-items:center;justify-content:center}
+.order-confirmation.show{display:flex}
+.order-card{width:min(560px,100%);max-height:92vh;overflow:auto;background:#fff;color:#20202a;padding:26px;border-radius:12px;position:relative}
+.order-card h2{font:normal 28px Georgia,serif;margin:8px 0;color:#63806b}
+.order-card .order-code{font-weight:bold;font-size:19px;margin:12px 0}
+.order-card .order-details{background:#fbf7f2;border:1px solid #eee5df;border-radius:8px;padding:14px;line-height:1.8;font-size:13px;white-space:pre-line}
+.order-card .order-status{display:inline-block;padding:7px 10px;border-radius:20px;background:#fff3d9;color:#805b17;font-size:12px;margin:8px 0}
+.order-card .add{margin-top:12px}
+.order-card .close{color:#20202a}
+body.dark .order-card{background:#24232a;color:#f5edf0}
+body.dark .order-card .order-details{background:#25242a;border-color:#45434b;color:#f5edf0}
+
+@media(max-width:850px){.products{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px}.hero{min-height:420px}.product-img{height:220px}}
+@media(max-width:560px){.nav{flex-wrap:wrap}.navlinks{order:3;width:100%;justify-content:center;padding:8px 0}.logo{font-size:25px}.hero{min-height:390px}.hero-inner{padding:45px 22px}.products{gap:12px}.product-img{height:175px}.product-info{padding:12px}.product-info h3{font-size:16px}.feature-grid{grid-template-columns:1fr;gap:8px}.about{grid-template-columns:1fr;gap:22px}.about-img{min-height:240px}.section{padding:48px 15px}.theme-btn{width:38px;height:38px}.card-demo-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topbar">ENVÍOS A TODO EL PERÚ · ESTILO Y COMODIDAD EN CADA PASO</div>
+<header class="header"><nav class="nav">
+<a class="logo" href="#">ZAGI<span>MAR</span></a>
+<div class="navlinks"><a href="#inicio">INICIO</a><a href="#catalogo">CATÁLOGO</a><a href="#nosotros">NOSOTROS</a><a href="#contacto">CONTACTO</a></div>
+<button class="cart-btn" onclick="openCart()">Carrito(<span id="cartCount">0</span>)</button>
+<button class="theme-btn" id="themeBtn" onclick="toggleTheme()" aria-label="Cambiar modo oscuro">🌙</button>
+</nav></header>
+
+<main>
+<section class="hero" id="inicio"><div class="hero-inner"><div class="eyebrow">Nueva colección · 2026</div><h1>Camina con estilo. Deja tu huella.</h1><p>Descubre zapatos diseñados para acompañarte en cada momento. Elegancia, personalidad y comodidad en un solo lugar.</p><a class="primary" href="#catalogo">Descubrir colección</a></div></section>
+
+<section class="section" id="catalogo"><div class="section-head"><small>Encuentra tu favorito</small><h2>Nuestra colección</h2><p>Modelos seleccionados para expresar tu estilo.</p></div>
+<div class="filters"><button class="filter active" onclick="filterProducts('Todos',this)">Todos</button><button class="filter" onclick="filterProducts('Tacones',this)">Tacones</button><button class="filter" onclick="filterProducts('Sandalias',this)">Sandalias</button><button class="filter" onclick="filterProducts('Plataformas',this)">Plataformas</button><button class="filter" onclick="filterProducts('Casual',this)">Casual</button></div>
+<div class="products" id="products"></div></section>
+
+<section class="features"><div class="feature-grid"><div class="feature"><strong>Envíos a todo el Perú</strong><p>Coordinamos la entrega de tu pedido a tu ciudad.</p></div><div class="feature"><strong>Compra con confianza</strong><p>Te acompañamos durante la selección y confirmación de tu compra.</p></div><div class="feature"><strong>Atención personalizada</strong><p>Resolvemos tus consultas por WhatsApp.</p></div></div></section>
+
+<section class="section about" id="nosotros"><div class="about-img" role="img" aria-label="Estilo y moda"></div><div><small style="color:var(--rose-dark);letter-spacing:.2em">Nuestra esencia</small><h2>Tu estilo, tu manera de caminar.</h2><p>En ZAGIMAR creemos que cada paso cuenta. Nuestra propuesta reúne diseños versátiles para que encuentres el calzado que mejor acompaña tu personalidad, tus actividades y tus momentos especiales.</p><p><b>ZAGIMAR</b> — elegancia que te acompaña.</p><a class="primary" href="#catalogo">Ver productos</a></div></section>
+
+<section class="newsletter" id="contacto"><h2>¿Necesitas ayuda?</h2><p>Escríbenos para consultar tallas, disponibilidad y envíos.</p><a class="primary" href="#" onclick="contactWhatsApp();return false">Contactar por WhatsApp</a></section>
+</main>
+
+<footer class="footer"><div class="logo">ZAGIMAR</div><p>TIENDA VIRTUAL · CALZADO FEMENINO<br>© 2026 ZAGIMAR. Todos los derechos reservados.<br>Instagram · Facebook · WhatsApp</p></footer>
+
+<!-- Modal producto -->
+<div class="modal-bg" id="productModal" onclick="if(event.target===this)closeProduct()">
+  <div class="modal"><button class="close" onclick="closeProduct()">×</button><div id="modalContent"></div></div>
+</div>
+
+<!-- Modal carrito -->
+<div class="modal-bg" id="cartModal" onclick="if(event.target===this)closeCart()">
+  <div class="modal">
+    <button class="close" onclick="closeCart()">×</button>
+    <h3>1. Carrito de compras</h3>
+    <div class="step-title"><span class="active">1. Carrito</span><span>2. Entrega</span><span>3. Pago</span></div>
+    <div id="cartItems"></div>
+    <div class="cart-total"><span>Subtotal</span><span id="cartTotal">S/ 0.00</span></div>
+    <div class="inline-feedback" id="cartFeedback"></div>
+    <div class="cart-actions">
+      <button class="continue-btn" onclick="continueShopping()">Seguir comprando</button>
+      <button class="add" onclick="checkout()">Continuar con la compra</button>
+    </div>
+    <p class="notice">El costo de envío se calcula en el siguiente paso según el destino.</p>
+  </div>
+</div>
+
+<!-- Modal entrega y pasarela -->
+<div class="modal-bg" id="checkoutModal" onclick="if(event.target===this)closeCheckout()">
+  <div class="modal">
+    <button class="close" onclick="closeCheckout()">×</button>
+    <h3>2. Entrega y pago</h3>
+    <div class="step-title"><span>1. Carrito</span><span class="active">2. Entrega</span><span class="active">3. Pago</span></div>
+    <p class="notice">Completa tus datos de entrega, elige cómo pagar y revisa el total final.</p>
+
+    <form class="checkout-form" id="checkoutForm" onsubmit="registrarPedido(event)">
+      <label>Nombre y apellido
+        <input id="customerName" required maxlength="100" placeholder="Ej. Camila Rojas">
+      </label>
+      <label>Celular (WhatsApp)
+        <input id="customerPhone" required pattern="^9[0-9]{8}$" title="Ingresa 9 dígitos empezando por 9" placeholder="999133382">
+      </label>
+
+      <label>Métodos de envío</label>
+      <div class="option-group" id="shippingOptions">
+        <div class="option-card selected" onclick="selectShipping('Recojo', 0, this)">
+          <div class="option-header"><span class="opt-label">● Recojo coordinado</span><span class="option-badge">GRATIS</span></div>
+          <div class="option-desc">Coordinación previa sin costo adicional.</div>
+        </div>
+        <div class="option-card" onclick="selectShipping('Delivery en Lima', 10, this)">
+          <div class="option-header"><span class="opt-label">○ Delivery en Lima</span><span class="option-badge">S/ 10.00</span></div>
+          <div class="option-desc">Entrega estimada en 24 a 48 horas hábiles.</div>
+        </div>
+        <div class="option-card" onclick="selectShipping('Envío a provincia', 18, this)">
+          <div class="option-header"><span class="opt-label">○ Envío a provincia</span><span class="option-badge">S/ 18.00</span></div>
+          <div class="option-desc">Agencia o courier nacional en 3 a 5 días hábiles.</div>
+        </div>
+      </div>
+
+      <label id="deliveryAddressWrap" style="display:none">Distrito, ciudad o dirección de entrega
+        <input id="deliveryAddress" maxlength="180" placeholder="Indica dónde recibirás tu pedido">
+      </label>
+
+      <label>Medio de pago</label>
+      <div class="option-group" id="paymentOptions">
+        <div class="option-card selected" onclick="selectPayment('Yape / Plin', 'yape', this)">
+          <div class="option-header"><span class="opt-label">● Yape / Plin</span><span class="option-badge">Inmediato</span></div>
+          <div class="option-desc">Pago rápido desde tu billetera móvil.</div>
+          <div class="option-detail">
+            Yape / Plin: <strong id="yapeNumber">999133382</strong>
+            <button type="button" class="copy-btn" onclick="event.stopPropagation(); copyValue('999133382', this)">Copiar</button><br>
+            Titular: <strong id="yapeHolder">ZAGIMAR GROUP S.A.C.</strong><br>
+            <small>Verifica el nombre antes de realizar el pago.</small>
+          </div>
+        </div>
+
+        <div class="option-card" onclick="selectPayment('Transferencia bancaria', 'transfer', this)">
+          <div class="option-header"><span class="opt-label">○ Transferencia / Depósito bancario</span><span class="option-badge">BCP / CCI</span></div>
+          <div class="option-desc">Transferencia directa o depósito en cuenta.</div>
+          <div class="option-detail">
+            Cuenta BCP Soles: <strong>191-98765432-0-12</strong>
+            <button type="button" class="copy-btn" onclick="event.stopPropagation(); copyValue('19198765432012', this)">Copiar</button><br>
+            CCI: <strong>00219119876543201254</strong><br>
+            Titular: <strong>ZAGIMAR GROUP S.A.C.</strong>
+          </div>
+        </div>
+
+        <div class="option-card" onclick="selectPayment('Tarjeta de crédito/débito (Demo)', 'card', this)">
+          <div class="option-header"><span class="opt-label">○ Tarjeta de crédito / débito</span><span class="option-badge">VISA · MC</span></div>
+          <div class="option-desc">Simulación de pasarela con tarjeta para revisión académica.</div>
+          <div class="option-detail">
+            <div class="card-demo-grid">
+              <input id="cardDemoNumber" maxlength="19" placeholder="•••• •••• •••• 4242">
+              <input id="cardDemoExpiry" maxlength="5" placeholder="MM/AA">
+              <input id="cardDemoCvv" maxlength="4" placeholder="CVV">
+            </div>
+            <small>Entorno de demostración: no se realiza ningún cargo real.</small>
+          </div>
+        </div>
+
+        <div class="option-card" onclick="selectPayment('Pago al recibir (coordinar)', 'cod', this)">
+          <div class="option-header"><span class="opt-label">○ Pago al recibir (coordinar)</span><span class="option-badge">Sujeto a zona</span></div>
+          <div class="option-desc">Coordina el pago al momento de la entrega según cobertura.</div>
+          <div class="option-detail">La disponibilidad contra entrega se confirma por WhatsApp.</div>
+        </div>
+      </div>
+
+      <div id="proofWrap">
+        <label>Número de operación (opcional)
+          <input id="paymentReference" maxlength="60" placeholder="Código de operación">
+        </label>
+        <label style="margin-top:8px">Captura del comprobante de pago (imagen)
+          <input id="paymentScreenshot" type="file" accept="image/*">
+        </label>
+      </div>
+
+      <div class="summary-box">
+        <div class="summary-row"><span>Subtotal productos</span><span id="sumSubtotal">S/ 0.00</span></div>
+        <div class="summary-row"><span>Costo de envío</span><span id="sumShipping">GRATIS</span></div>
+        <div class="summary-row summary-total"><span>Total a pagar</span><span id="sumTotal">S/ 0.00</span></div>
+      </div>
+
+      <div class="inline-feedback" id="checkoutFeedback"></div>
+      <p class="checkout-help">Después de registrar el pedido, pulsa «Enviar pedido y comprobante por WhatsApp». Si tu navegador no permite adjuntar automáticamente la imagen, podrás seleccionarla manualmente en WhatsApp.</p>
+      <button class="add" type="submit">Registrar pedido y continuar a pago</button>
+    </form>
+  </div>
+</div>
+
+<!-- Confirmación de pedido -->
+<div class="order-confirmation" id="orderConfirmation">
+  <div class="order-card">
+    <button class="close" onclick="closeOrderConfirmation()">×</button>
+    <h2>¡Pedido registrado!</h2>
+    <p>Gracias por comprar en ZAGIMAR.</p>
+    <div class="order-code" id="orderCode"></div>
+    <span class="order-status" id="orderStatusBadge">Pago pendiente de verificación</span>
+    <div class="order-details" id="orderDetails"></div>
+    <p class="notice">Tu pedido queda registrado en este navegador (demostración). La tienda debe verificar el pago y confirmar la disponibilidad antes de preparar la entrega.</p>
+    <button class="add" onclick="sendOrderWhatsApp()">Enviar pedido y comprobante por WhatsApp</button>
+    <button class="continue-btn" onclick="closeOrderConfirmation()" style="margin-top:8px">Cerrar</button>
+  </div>
+</div>
+
+<script>
+const products=[
+{id:1,name:'Tacón Aurora',category:'Tacones',price:129.90,old:149.90,size:[35,36,37,38,39],stock:4,img:'https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80',tag:'DESTACADO',desc:'Tacón elegante para ocasiones especiales.'},
+{id:5,name:'Tacón Etileto',category:'Tacones',price:119.90,size:[35,36,37,38,39],stock:5,img:'https://cdnx.jumpseller.com/marglo-shoes/image/80342700/resize/480/600?1787351914',tag:'ELEGANTE',desc:'Tacón moderno para eventos y reuniones.'},
+{id:6,name:'Tacón Diva',category:'Tacones',price:149.90,size:[35,36,37,38,39],stock:3,img:'https://mercury.vtexassets.com/arquivos/ids/21524284/image-96714798f6e644fbab49a7eb4c199915.jpg?v=638919122664130000',tag:'NUEVO',desc:'Diseño sofisticado con acabado elegante.'},
+{id:2,name:'Sandalia Serena',category:'Sandalias',price:99.90,size:[35,36,37,38,39],stock:6,img:'https://hmperu.vtexassets.com/unsafe/1280x0/center/middle/https%3A%2F%2Fhmperu.vtexassets.com%2Farquivos%2Fids%2F6883542%2FSandalias-alpargata---Dorado---H-M-PE.jpg%3Fv%3D639295363785100000',tag:'NUEVO',desc:'Ligera y versátil para tus días.'},
+{id:7,name:'Sandalia Sol',category:'Sandalias',price:109.90,size:[35,36,37,38,39],stock:7,img:'https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/2375/PMP20001662255/imagen2-4.jpeg',tag:'VERANO',desc:'Sandalia fresca para lucir cómoda y estilizada.'},
+{id:8,name:'Sandalia Luna',category:'Sandalias',price:115.90,size:[35,36,37,38,39],stock:4,img:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyCgcHwTf-XWqDDcxKMy2Di-dOOC0qUH61llgJLi77c4rm9wxT5MpBQ2ib&s=10',tag:'',desc:'Diseño sencillo, femenino y versátil.'},
+{id:3,name:'Plataforma Alma',category:'Plataformas',price:139.90,size:[35,36,37,38,39],stock:3,img:'https://luisatoledo.es/1501/alpargatas-negras-ana.jpg',tag:'TENDENCIA',desc:'Altura y comodidad con personalidad.'},
+{id:9,name:'Plataforma Élite',category:'Plataformas',price:159.90,size:[35,36,37,38,39],stock:5,img:'https://www.sevenseven.com/dw/image/v2/BHFM_PRD/on/demandware.static/-/Sites-storefront_catalog_sevenseven/default/dw51af933b/images/hi-res/SevenSeven/Sandalias-para-mujer-28690064-10_4.jpg?sw=1500&sh=1800',tag:'DESTACADO',desc:'Plataforma llamativa para un look moderno.'},
+{id:10,name:'Plataforma Beige',category:'Plataformas',price:149.90,size:[35,36,37,38,39],stock:4,img:'https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/3170/PMP20001233197/full_image-2',tag:'NUEVO',desc:'Combinación de altura, estilo y comodidad.'},
+{id:11,name:'Zapatilla Romina',category:'Casual',price:119.90,size:[35,36,37,38,39],stock:6,img:'https://modacosmos.com/cdn/shop/files/106688BLANCO_7.jpg?v=1782360994&width=1200',tag:'CASUAL',desc:'Zapatilla cómoda para acompañar tu día.'},
+{id:12,name:'Mocasín Valeria',category:'Casual',price:99.90,size:[35,36,37,38,39],stock:7,img:'https://viale.pe/cdn/shop/files/DENI-2606-CHERRY_fc02622b-0b95-45d4-af4b-d61115326140.jpg?v=1793603247&width=1500',tag:'NUEVO',desc:'Un calzado versátil y fácil de combinar.'},
+{id:13,name:'Zapatillas Casu',category:'Casual',price:99.90,size:[35,36,37,38,39],stock:7,img:'https://image.made-in-china.com/202f0j00CFRoOmsJivba/Fashion-Shoes-Flat-Heel-Casuales-Female-Sneakers-Women-Casual-Shoes.webp',tag:'NUEVO',desc:'Un calzado versátil'}
+];
+
+let cart=[],selectedProduct=null,selectedSize=null,ultimoPedido=null;
+let shippingSelection={type:'Recojo',cost:0};
+let paymentSelection={method:'Yape / Plin',mode:'yape'};
+
+// CONFIGURA AQUÍ LOS DATOS REALES DE COBRO ANTES DE PUBLICAR LA TIENDA.
+const YAPE_NUMERO='999133382';
+const YAPE_TITULAR='ZAGIMAR GROUP S.A.C.';
+document.getElementById('yapeNumber').textContent=YAPE_NUMERO;
+document.getElementById('yapeHolder').textContent=YAPE_TITULAR;
+
+function money(n){return 'S/ '+Number(n).toFixed(2)}
+
+function showFeedback(id,msg){
+  const el=document.getElementById(id);
+  if(!el)return;
+  el.textContent=msg;
+  el.classList.add('show');
+}
+function clearFeedback(id){
+  const el=document.getElementById(id);
+  if(!el){return;}
+  el.textContent='';
+  el.classList.remove('show');
+}
+
+function renderProducts(category='Todos'){
+  const list=document.getElementById('products');
+  list.innerHTML='';
+  products.filter(p=>category==='Todos'||p.category===category).forEach(p=>{
+    list.innerHTML+=`<article class="product"><div class="product-img"><img src="${p.img}" alt="${p.name}" loading="lazy">${p.tag?`<span class="tag">${p.tag}</span>`:''}</div><div class="product-info"><h3>${p.name}</h3><p class="desc">${p.desc}</p><div class="price">${money(p.price)} ${p.old?`<span class="old">${money(p.old)}</span>`:''}</div><div class="stock">${p.stock>0?'Disponible · consulta tu talla':'Agotado'}</div><button class="add" ${p.stock===0?'disabled':''} onclick="openProduct(${p.id})">Elegir talla</button></div></article>`;
+  });
+}
+
+function filterProducts(c,b){
+  document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');
+  renderProducts(c);
+}
+
+function openProduct(id){
+  selectedProduct=products.find(p=>p.id===id);
+  selectedSize=null;
+  document.getElementById('modalContent').innerHTML=`<h3>${selectedProduct.name}</h3><p>${selectedProduct.desc}</p><p><b>${money(selectedProduct.price)}</b></p><label>Selecciona tu talla:</label><div class="sizes">${selectedProduct.size.map(s=>`<button type="button" class="size" onclick="chooseSize(${s},this)">${s}</button>`).join('')}</div><label>Stock referencial: ${selectedProduct.stock} unidades</label><div class="inline-feedback" id="productFeedback"></div><button type="button" class="add" onclick="addToCart()">Agregar a la bolsa</button>`;
+  document.getElementById('productModal').classList.add('show');
+}
+
+function chooseSize(s,b){
+  selectedSize=s;
+  clearFeedback('productFeedback');
+  document.querySelectorAll('.size').forEach(x=>x.classList.remove('selected'));
+  b.classList.add('selected');
+}
+
+function closeProduct(){document.getElementById('productModal').classList.remove('show')}
+
+function addToCart(){
+  if(!selectedSize){
+    showFeedback('productFeedback','Selecciona una talla antes de agregar a la bolsa.');
+    return;
+  }
+  const existing=cart.find(x=>x.id===selectedProduct.id&&x.size===selectedSize);
+  if(existing)existing.qty++;
+  else cart.push({id:selectedProduct.id,size:selectedSize,qty:1});
+  updateCart();
+  closeProduct();
+  openCart();
+}
+
+function updateCart(){
+  document.getElementById('cartCount').textContent=cart.reduce((a,x)=>a+x.qty,0);
+}
+
+function getCartSubtotal(){
+  return cart.reduce((a,x)=>{
+    const p=products.find(item=>item.id===x.id);
+    return a+(p?p.price*x.qty:0);
+  },0);
+}
+
+function openCart(){
+  clearFeedback('cartFeedback');
+  const el=document.getElementById('cartItems');
+  if(!cart.length){
+    el.innerHTML='<p class="empty">Tu bolsa está vacía. Explora nuestra colección.</p>';
+  }else{
+    el.innerHTML=cart.map((x,i)=>{
+      const p=products.find(item=>item.id===x.id);
+      return `<div class="cart-line"><div><b>${p.name}</b><small>Talla ${x.size} · Cantidad ${x.qty}</small></div><div>${money(p.price*x.qty)}<br><button type="button" onclick="removeItem(${i})" style="border:0;background:none;color:#a95f68;font-size:11px">Eliminar</button></div></div>`;
+    }).join('');
+  }
+  document.getElementById('cartTotal').textContent=money(getCartSubtotal());
+  document.getElementById('cartModal').classList.add('show');
+}
+
+function closeCart(){document.getElementById('cartModal').classList.remove('show')}
+
+function removeItem(i){cart.splice(i,1);updateCart();openCart()}
+
+function updateCheckoutTotals(){
+  const subtotal=getCartSubtotal();
+  const total=subtotal+shippingSelection.cost;
+  document.getElementById('sumSubtotal').textContent=money(subtotal);
+  document.getElementById('sumShipping').textContent=shippingSelection.cost===0?'GRATIS':money(shippingSelection.cost);
+  document.getElementById('sumTotal').textContent=money(total);
+}
+
+function selectShipping(type,cost,cardEl){
+  shippingSelection={type,cost};
+  document.querySelectorAll('#shippingOptions .option-card').forEach(c=>{
+    c.classList.remove('selected');
+    const lbl=c.querySelector('.opt-label');
+    if(lbl&&lbl.textContent.startsWith('● '))lbl.textContent='○ '+lbl.textContent.slice(2);
+  });
+  cardEl.classList.add('selected');
+  const activeLbl=cardEl.querySelector('.opt-label');
+  if(activeLbl&&activeLbl.textContent.startsWith('○ '))activeLbl.textContent='● '+activeLbl.textContent.slice(2);
+
+  const wrap=document.getElementById('deliveryAddressWrap');
+  const input=document.getElementById('deliveryAddress');
+  const needsAddress=type!=='Recojo';
+  wrap.style.display=needsAddress?'grid':'none';
+  input.required=needsAddress;
+  updateCheckoutTotals();
+}
+
+function selectPayment(method,mode,cardEl){
+  paymentSelection={method,mode};
+  document.querySelectorAll('#paymentOptions .option-card').forEach(c=>{
+    c.classList.remove('selected');
+    const lbl=c.querySelector('.opt-label');
+    if(lbl&&lbl.textContent.startsWith('● '))lbl.textContent='○ '+lbl.textContent.slice(2);
+  });
+  cardEl.classList.add('selected');
+  const activeLbl=cardEl.querySelector('.opt-label');
+  if(activeLbl&&activeLbl.textContent.startsWith('○ '))activeLbl.textContent='● '+activeLbl.textContent.slice(2);
+
+  document.getElementById('proofWrap').style.display=mode==='cod'?'none':'block';
+}
+
+function copyValue(val,btn){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(val).catch(()=>{});
+  }
+  const prev=btn.textContent;
+  btn.textContent='Copiado';
+  setTimeout(()=>{btn.textContent=prev;},1800);
+}
+
+function checkout(){
+  if(!cart.length){
+    showFeedback('cartFeedback','Tu bolsa está vacía. Agrega al menos un producto antes de continuar.');
+    return;
+  }
+  clearFeedback('checkoutFeedback');
+  updateCheckoutTotals();
+  closeCart();
+  document.getElementById('checkoutModal').classList.add('show');
+}
+
+function closeCheckout(){document.getElementById('checkoutModal').classList.remove('show')}
+
+function registrarPedido(event){
+  event.preventDefault();
+  clearFeedback('checkoutFeedback');
+  if(!cart.length){
+    showFeedback('checkoutFeedback','Tu bolsa está vacía.');
+    return;
+  }
+  const subtotal=getCartSubtotal();
+  const total=subtotal+shippingSelection.cost;
+  const items=cart.map(x=>{
+    const p=products.find(item=>item.id===x.id);
+    return {name:p.name,size:x.size,qty:x.qty,unitPrice:p.price,subtotal:p.price*x.qty};
+  });
+  const now=new Date();
+  const stamp=now.getFullYear()+String(now.getMonth()+1).padStart(2,'0')+String(now.getDate()).padStart(2,'0');
+  const code='ZG-'+stamp+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
+  const statusText=paymentSelection.mode==='card'?'Simulación de tarjeta registrada (pendiente de verificación)':'Pago pendiente de verificación';
+
+  ultimoPedido={
+    code,
+    createdAt:now.toISOString(),
+    customer:document.getElementById('customerName').value.trim(),
+    phone:document.getElementById('customerPhone').value.trim(),
+    delivery:shippingSelection.type,
+    shippingCost:shippingSelection.cost,
+    address:document.getElementById('deliveryAddress').value.trim(),
+    payment:paymentSelection.method,
+    paymentReference:document.getElementById('paymentReference').value.trim(),
+    items,
+    subtotal,
+    total,
+    status:statusText
+  };
+
+  const screenshot=document.getElementById('paymentScreenshot').files[0]||null;
+  ultimoPedido.screenshotName=screenshot?screenshot.name:'';
+  window.pedidoScreenshot=screenshot;
+
+  try{
+    const orders=JSON.parse(localStorage.getItem('zagimar-orders')||'[]');
+    orders.push(ultimoPedido);
+    localStorage.setItem('zagimar-orders',JSON.stringify(orders));
+  }catch(err){
+    console.warn('No se pudo guardar el pedido en este navegador.',err);
+  }
+
+  mostrarConfirmacion(ultimoPedido);
+  closeCheckout();
+  document.getElementById('checkoutForm').reset();
+  document.getElementById('deliveryAddressWrap').style.display='none';
+  shippingSelection={type:'Recojo',cost:0};
+  paymentSelection={method:'Yape / Plin',mode:'yape'};
+  updateCheckoutTotals();
+}
+
+function mostrarConfirmacion(order){
+  document.getElementById('orderCode').textContent='Pedido N.° '+order.code;
+  document.getElementById('orderStatusBadge').textContent=order.status;
+  const rows=order.items.map(i=>`${i.name} · Talla ${i.size} · x${i.qty} · ${money(i.subtotal)}`).join('\n');
+  const deliveryText=order.delivery+(order.address?' · '+order.address:'');
+  const shippingText=order.shippingCost===0?'GRATIS':money(order.shippingCost);
+  const details=`Cliente: ${order.customer}\nCelular: ${order.phone}\n\n${rows}\n\nSubtotal: ${money(order.subtotal)}\nEnvío: ${shippingText}\nTotal: ${money(order.total)}\nEntrega: ${deliveryText}\nMedio de pago: ${order.payment}${order.paymentReference?'\nN.° operación: '+order.paymentReference:''}\nEstado: ${order.status}`;
+  document.getElementById('orderDetails').textContent=details;
+  document.getElementById('orderConfirmation').classList.add('show');
+}
+
+function closeOrderConfirmation(){document.getElementById('orderConfirmation').classList.remove('show')}
+
+async function sendOrderWhatsApp(){
+  if(!ultimoPedido)return;
+  const o=ultimoPedido;
+  const rows=o.items.map(i=>`${i.name} - talla ${i.size} - cantidad ${i.qty} - ${money(i.subtotal)}`).join('\n');
+  const shippingText=o.shippingCost===0?'GRATIS':money(o.shippingCost);
+  const msg=`Hola ZAGIMAR, registré el pedido ${o.code}.\nCliente: ${o.customer}\nCelular: ${o.phone}\n${rows}\nSubtotal: ${money(o.subtotal)}\nEnvío: ${shippingText}\nTotal: ${money(o.total)}\nEntrega: ${o.delivery}${o.address?' - '+o.address:''}\nMedio de pago: ${o.payment}${o.paymentReference?'\nOperación: '+o.paymentReference:''}\nEstado: ${o.status}. Por favor confirmar recepción.`;
+  const waUrl='https://wa.me/51913734721?text='+encodeURIComponent(msg);
+  const file=window.pedidoScreenshot;
+  if(file&&navigator.canShare&&navigator.canShare({files:[file]})){
+    try{
+      await navigator.share({files:[file],title:'Comprobante '+o.code,text:msg});
+    }catch(e){
+      if(e.name!=='AbortError')window.open(waUrl,'_blank');
+      return;
+    }
+  }else{
+    window.open(waUrl,'_blank');
+  }
+  cart=[];
+  updateCart();
+  closeOrderConfirmation();
+  document.getElementById('paymentScreenshot').value='';
+  window.pedidoScreenshot=null;
+}
+
+function contactWhatsApp(){window.open('https://wa.me/51999133382?text='+encodeURIComponent('Hola ZAGIMAR, quisiera información sobre sus productos.'),'_blank')}
+function continueShopping(){closeCart();document.getElementById('catalogo').scrollIntoView({behavior:'smooth'})}
+function toggleTheme(){const body=document.body;body.classList.toggle('dark');const dark=body.classList.contains('dark');document.getElementById('themeBtn').textContent=dark?'☀️':'🌙';localStorage.setItem('zagimar-theme',dark?'dark':'light')}
+(function(){const saved=localStorage.getItem('zagimar-theme');if(saved==='dark'){document.body.classList.add('dark');document.getElementById('themeBtn').textContent='☀️'}})()
+renderProducts();
+updateCheckoutTotals();
+</script>
+</body>
+</html>
